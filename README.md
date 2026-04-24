@@ -53,23 +53,25 @@ This implementation targets binary labels in `{0, 1}` only.
 ```text
 .
 |-- docs/
-|   `-- math_breakdown.md   # Full math note for the OR example
+|   `-- math_breakdown.md         # Full math note for the OR example
 |-- core/
 |   |-- __init__.py
-|   `-- models.py            # PerceptronModel
+|   `-- models.py                 # PerceptronModel
 |-- engine/
 |   |-- __init__.py
-|   `-- trainer.py           # Training loop and inference wrapper
+|   `-- trainer.py                # Training loop and inference wrapper
 |-- examples/
-|   |-- __init__.py
-|   `-- main.py              # OR-gate demo
+|   `-- main.py                   # OR-gate demo
 |-- optim/
 |   |-- __init__.py
-|   `-- perceptron_optimizer.py  # Learning rule and config
+|   `-- perceptron_optimizer.py   # Learning rule and config
 |-- viz/
 |   |-- __init__.py
-|   `-- visualizer.py        # Dataset and metric plots
-`-- requirements.txt
+|   `-- visualizer.py             # Dataset and metric plots
+|-- requirements.txt
+|-- .gitignore
+|-- .gitattributes
+`-- LICENSE
 ```
 
 ## Installation
